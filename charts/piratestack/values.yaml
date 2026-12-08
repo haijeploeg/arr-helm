@@ -334,7 +334,7 @@ tautulli:
   enable: true
 
   image:
-    tag: 2.19.1
+    tag: 2.19.2
     pullPolicy: Always
     repository: lscr.io/linuxserver/tautulli
 
