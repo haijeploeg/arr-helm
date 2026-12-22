@@ -64,6 +64,26 @@ entries:
     version: 1.0.0
   piratestack:
   - apiVersion: v2
+    created: "2026-12-22T22:55:59.196614072Z"
+    description: Full arr based setup for homelab
+    digest: a14a7ad001b19982cdf70196853d1240f8abf0c4473e3cced33ebaccd4da9e11
+    home: https://github.com/haijeploeg/arr-helm/tree/main/charts/piratestack
+    keywords:
+    - sonarr
+    - radarr
+    - tautulli
+    - prowlarr
+    - sabnzbd
+    - bazarr
+    - maintainerr
+    maintainers:
+    - email: ploeg.haije@gmail.com
+      name: haijeploeg
+    name: piratestack
+    urls:
+    - https://haijeploeg.github.io/arr-helm/piratestack-2.81.0.tgz
+    version: 2.81.0
+  - apiVersion: v2
     created: "2026-12-20T20:56:08.218935349Z"
     description: Full arr based setup for homelab
     digest: 6b9421715e2fed4dedfea778642890e63ea5f2a927a952b053ba40425b295faf
@@ -2422,4 +2442,4 @@ entries:
     urls:
     - https://haijeploeg.github.io/arr-helm/sonarr-1.0.0.tgz
     version: 1.0.0
-generated: "2026-12-20T20:56:08.217766959Z"
+generated: "2026-12-22T22:55:59.194077961Z"
